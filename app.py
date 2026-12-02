@@ -3,11 +3,11 @@ from groq import Groq
 st.set_page_config (page_title = "ai_interview_assist")
 st.title("AI_INTERVIEW_ASSISTANT")
 st.caption("created by kanishka")
-roles=st.selectbox("job role",
+role=st.selectbox("job role",
 ["python developer","java developer","Data Analyst","Full Stack Developer"])
 key = st.secrets["groqa_api_key"]
 client = Groq(api_key=key)
-prompt = "generate 5 interview questions for the role of" +role
+prompt = "generate 5 interview questions for the role of"+role
 if st.button("Generate response"):
   response = client.chat.completions.create(
     model = "openai/gpt-oss-120b",
