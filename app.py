@@ -16,7 +16,7 @@ with st.sidebar:
     with tab1:
         st.write("Name : kanishka S")
         st.write("Year : Final Year")
-        st.write("College : Your College Name")
+        st.write("College : Sethu Institute Of Technology")
         st.write("Self Introduction : I am a Computer Science student interested in programming and technology.")
 
     tab2 = st.expander("Project Description")
