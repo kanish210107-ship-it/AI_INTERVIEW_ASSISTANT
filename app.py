@@ -12,8 +12,8 @@ st.caption("Created by Kanishka")
 st.divider()
 key = st.secrets["groqa_api_key"]
 client = Groq(api_key=key)
-st.sidebar.title("👩‍💻 My Dashboard")
-with st.sidebar.expander("👤 Your Profile", expanded=True):
+st.sidebar.title(" My Dashboard")
+with st.sidebar.expander("Your Profile", expanded=True):
 
     st.write("**Name:** Kanishka")
     st.write("**Year:** Third Year")
@@ -26,7 +26,7 @@ with st.sidebar.expander("👤 Your Profile", expanded=True):
     I am interested in software development, programming
     and emerging AI technologies.
     """)
-with st.sidebar.expander("📌 Project Description"):
+with st.sidebar.expander("Project Description"):
 
     st.write("**Project Name:** AI Interview Assistant")
 
@@ -78,7 +78,7 @@ Difficulty Level: {difficulty}
 Provide clear and relevant technical interview questions.
 Number the questions from 1 to 5.
 """
-if st.button("🚀 Generate Interview Questions"):
+if st.button(" Generate Interview Questions"):
 
     try:
 
@@ -107,7 +107,7 @@ if st.button("🚀 Generate Interview Questions"):
             output = response.choices[0].message.content
         st.success("Interview Questions Generated Successfully!")
 
-        st.subheader("📝 Your Interview Questions")
+        st.subheader(" Your Interview Questions")
 
         st.write(output)
 
