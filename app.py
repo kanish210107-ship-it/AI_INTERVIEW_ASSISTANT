@@ -3,7 +3,7 @@ from groq import Groq
 
 st.set_page_config(page_title="AI_Interview_Assist")
 st.title("AI Interview Assistant")
-st.caption("Created by : Rithika M")
+st.caption("Created by : Kanishka S")
 
 role = st.selectbox("Job role",
 ["Python developer", "Java developer", "Data Analyst", "Full stact developer"])
